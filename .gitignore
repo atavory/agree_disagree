@@ -1,0 +1,10 @@
+# Data and run outputs are never committed (MovieLens-1M may not be redistributed; corpora and model files are large).
+data/lm/
+data/ml1m/
+data/cifar100/
+runs/
+__pycache__/
+*.pt
+*.npy
+*.bin
+*.part
